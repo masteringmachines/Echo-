@@ -1,0 +1,13 @@
+[package]
+name = "echo"
+version = "0.1.0"
+edition = "2021"
+description = "A personal Markov chain voice generator — trained on your own writing"
+authors = ["Mastering"]
+license = "MIT"
+readme = "README.md"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+rand = "0.8"
+colored = "2"
